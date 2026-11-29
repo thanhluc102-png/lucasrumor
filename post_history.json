@@ -9950,12 +9950,12 @@
     ],
     "publish_time": "2026-11-25T23:59:00.043125",
     "performance": {
-      "reactions": 7,
+      "reactions": 8,
       "comments": 0,
       "comments_total": 1,
       "own_comments": 1,
       "shares": 0,
-      "score": 7
+      "score": 8
     }
   },
   {
@@ -10123,6 +10123,31 @@
       "💬 Anh em đã nhận được cảnh báo này của Telegram chưa, và có chịu cập nhật không?"
     ],
     "publish_time": "2026-11-28T16:36:53.238387",
+    "performance": {
+      "reactions": 0,
+      "comments": 0,
+      "comments_total": 1,
+      "own_comments": 1,
+      "shares": 0,
+      "score": 0
+    }
+  },
+  {
+    "post_id": "1920842954802282_1632703265563666",
+    "title": "iPhone Duo đấu Galaxy Z Fold 8: Máy nào đáng tiền hơn?",
+    "summary": "Sau hơn một tháng dùng iPhone Duo, một biên tập viên 9to5Mac đặt máy cạnh Galaxy Z Fold 8 để chỉ ra điểm mạnh và điểm yếu của mỗi bên. Dù yêu thích Duo, anh thừa nhận máy chưa hoàn hảo.",
+    "category": "iPhone",
+    "visual_type": "comparison",
+    "source": "9to5Mac",
+    "article_link": "https://9to5mac.com/2026/11/28/iphone-duo-vs-samsung-z-fold-8-comparison-which-is-better/",
+    "bullets": [
+      "📅 iPhone Duo đã ra mắt hơn một tháng và tác giả dùng liên tục từ đó đến nay.",
+      "❤️ Tác giả tự nhận là người dùng yêu thích iPhone Duo, nhưng vẫn thừa nhận máy chưa hoàn hảo.",
+      "⚔️ Đối thủ được đặt lên bàn cân là Samsung Galaxy Z Fold 8, với bài viết chia rõ máy nào làm tốt hơn ở từng mặt.",
+      "📝 Trước đó, tác giả đã có bài cảm nhận sau 24 giờ dùng iPhone Duo (đăng ngày 24/10/2026).",
+      "💬 Anh em đang dùng hay định mua iPhone Duo: bạn chọn gập kiểu Apple hay vẫn trung thành với Galaxy Z Fold 8?"
+    ],
+    "publish_time": "2026-11-29T01:01:22.232116",
     "performance": null
   }
 ]
