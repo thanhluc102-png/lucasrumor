@@ -10148,6 +10148,31 @@
       "💬 Anh em đang dùng hay định mua iPhone Duo: bạn chọn gập kiểu Apple hay vẫn trung thành với Galaxy Z Fold 8?"
     ],
     "publish_time": "2026-11-29T01:01:22.232116",
+    "performance": {
+      "reactions": 0,
+      "comments": 1,
+      "comments_total": 2,
+      "own_comments": 1,
+      "shares": 0,
+      "score": 3
+    }
+  },
+  {
+    "post_id": "1920842954802282_1633262182174441",
+    "title": "Apple lặng lẽ vá lỗi Rosetta tự gây ra ở macOS Golden Gate",
+    "summary": "Apple âm thầm sửa vấn đề liên quan đến Rosetta, lớp dịch mã giúp app Intel chạy trên Mac chip Apple, vốn do chính hãng gây ra trong macOS Golden Gate. Doanh nghiệp quản lý hàng loạt máy Mac là nhóm chịu ảnh hưởng trực tiếp.",
+    "category": "Tin nóng",
+    "visual_type": "announcement",
+    "source": "9to5Mac",
+    "article_link": "https://9to5mac.com/2026/11/28/apple-quietly-fixes-the-rosetta-problem-it-created-in-golden-gate/",
+    "bullets": [
+      "🛠️ Apple đã lặng lẽ sửa vấn đề Rosetta phát sinh trong macOS Golden Gate",
+      "💻 Rosetta là lớp dịch giúp app Intel chạy trên Mac chip Apple silicon",
+      "🏢 Doanh nghiệp và đội IT quản lý nhiều máy Mac chịu ảnh hưởng trực tiếp nhất",
+      "📄 Nguồn gốc là bài Apple @ Work của 9to5Mac; dữ liệu có sẵn chưa nêu chi tiết kỹ thuật",
+      "💬 Anh em dùng Mac có còn phụ thuộc app Intel qua Rosetta không, hay đã chuyển hết sang bản native?"
+    ],
+    "publish_time": "2026-11-29T12:56:05.608936",
     "performance": null
   }
 ]
