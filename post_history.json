@@ -10223,6 +10223,31 @@
       "💬 Bạn có tin tưởng dùng bằng lái số trên iPhone thay cho thẻ nhựa không?"
     ],
     "publish_time": "2026-11-30T05:58:45.667541",
+    "performance": {
+      "reactions": 3,
+      "comments": 0,
+      "comments_total": 1,
+      "own_comments": 1,
+      "shares": 0,
+      "score": 3
+    }
+  },
+  {
+    "post_id": "1920842954802282_1634837278683598",
+    "title": "Agent AI treo build trên Mac mini: iPhone cứu bạn được không?",
+    "summary": "Astropad Workbench cho phép mở terminal và điều khiển từ xa Mac (như Mac mini) ngay từ iPhone, iPad hoặc Mac khác, giúp xử lý khi AI agent dừng lại hỏi ý kiến giữa chừng, tránh gián đoạn công việc.",
+    "category": "Apple AI",
+    "visual_type": "announcement",
+    "source": "MacStories",
+    "article_link": "https://www.macstories.net/sponsored/astropad-workbench-remote-desktop-and-terminal-for-ai-agents-sponsor/",
+    "bullets": [
+      "🖥️ Mở terminal trên Mac từ xa, ví dụ chiếc Mac mini đang chạy AI agent",
+      "📱 Hỗ trợ điều khiển từ iPhone, iPad hoặc một chiếc Mac khác",
+      "⏱️ Mục tiêu chính: xử lý ngay khi agent chờ phản hồi, tránh downtime khi build",
+      "📢 Lưu ý: đây là bài tài trợ (Sponsor) trên MacStories",
+      "💬 Anh em có dám giao Mac mini cho AI agent chạy qua đêm không, hay vẫn phải ngồi canh?"
+    ],
+    "publish_time": "2026-11-30T20:47:27.344576",
     "performance": null
   }
 ]
