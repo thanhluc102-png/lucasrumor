@@ -10174,12 +10174,12 @@
     ],
     "publish_time": "2026-11-29T12:56:05.608936",
     "performance": {
-      "reactions": 0,
+      "reactions": 1,
       "comments": 0,
       "comments_total": 1,
       "own_comments": 1,
       "shares": 0,
-      "score": 0
+      "score": 1
     }
   },
   {
@@ -10198,6 +10198,31 @@
       "💬 Anh em có muốn tự tay độ thử chiếc iPod nano cũ trong nhà không?"
     ],
     "publish_time": "2026-11-29T22:27:49.042586",
+    "performance": {
+      "reactions": 2,
+      "comments": 0,
+      "comments_total": 1,
+      "own_comments": 1,
+      "shares": 0,
+      "score": 2
+    }
+  },
+  {
+    "post_id": "1920842954802282_1634103322090327",
+    "title": "Apple Wallet: 2 bang Mỹ nói 'không' với bằng lái số trên iPhone",
+    "summary": "Bằng lái xe trong Apple Wallet tiếp tục mở rộng tại Mỹ, nhưng có hai bang vừa cho biết sẽ không triển khai. Người dùng iPhone ở các bang này chưa thể thêm bằng lái vào Wallet.",
+    "category": "iPhone",
+    "visual_type": "announcement",
+    "source": "9to5Mac",
+    "article_link": "https://9to5mac.com/2026/11/29/these-us-states-just-said-no-to-apple-wallet-drivers-licenses/",
+    "bullets": [
+      "🪪 Bằng lái trong Apple Wallet vẫn đang mở rộng sang nhiều bang tại Mỹ",
+      "🚫 Hai bang vừa cho biết sẽ không triển khai tính năng này",
+      "📱 Người dùng iPhone ở các bang đó chưa thể thêm bằng lái vào Wallet",
+      "🗺️ Việc triển khai phụ thuộc vào từng bang, không chỉ do Apple quyết định",
+      "💬 Bạn có tin tưởng dùng bằng lái số trên iPhone thay cho thẻ nhựa không?"
+    ],
+    "publish_time": "2026-11-30T05:58:45.667541",
     "performance": null
   }
 ]
