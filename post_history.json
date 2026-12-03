@@ -10224,12 +10224,12 @@
     ],
     "publish_time": "2026-11-30T05:58:45.667541",
     "performance": {
-      "reactions": 4,
-      "comments": 0,
-      "comments_total": 1,
+      "reactions": 8,
+      "comments": 1,
+      "comments_total": 2,
       "own_comments": 1,
-      "shares": 0,
-      "score": 4
+      "shares": 1,
+      "score": 16
     }
   },
   {
@@ -10273,6 +10273,31 @@
       "💬 Anh em chịu trả giá cao để có iPhone không viền, hay thà giữ thiết kế vừa phải mà rẻ hơn?"
     ],
     "publish_time": "2026-12-02T13:31:29.752861",
+    "performance": {
+      "reactions": 2,
+      "comments": 0,
+      "comments_total": 1,
+      "own_comments": 1,
+      "shares": 0,
+      "score": 2
+    }
+  },
+  {
+    "post_id": "1920842954802282_1638091731691486",
+    "title": "Apple Music có app riêng trên 2 triệu xe BMW, Mini: Tài xế được lợi gì?",
+    "summary": "Apple Music giờ có thể tải về dưới dạng ứng dụng gốc trên khoảng 2 triệu xe BMW và Mini tương thích, theo thông báo từ BMW hôm nay. Tài xế nghe nhạc trực tiếp trên xe mà không cần phụ thuộc vào điện thoại.",
+    "category": "Tin nóng",
+    "visual_type": "stat",
+    "source": "MacRumors",
+    "article_link": "https://www.macrumors.com/2026/12/03/apple-music-native-app-bmw-mini-vehicles/",
+    "bullets": [
+      "🚗 Apple Music ra mắt dạng ứng dụng gốc (native) trên xe BMW và Mini",
+      "📊 Khoảng 2 triệu xe tương thích có thể tải app về",
+      "📢 Thông tin do chính BMW công bố hôm nay trên trang tin của hãng",
+      "🎵 Nghe nhạc trực tiếp trên màn hình xe, không chỉ qua kết nối điện thoại",
+      "💬 Anh em lái BMW hay Mini thấy app gốc này có tiện hơn CarPlay không?"
+    ],
+    "publish_time": "2026-12-03T17:47:14.423671",
     "performance": null
   }
 ]
