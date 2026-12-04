@@ -10323,6 +10323,31 @@
       "💬 Anh em có hay tìm lại mail cũ trên điện thoại không, tính năng này có đáng dùng không?"
     ],
     "publish_time": "2026-12-04T10:06:18.189596",
+    "performance": {
+      "reactions": 0,
+      "comments": 0,
+      "comments_total": 1,
+      "own_comments": 1,
+      "shares": 0,
+      "score": 0
+    }
+  },
+  {
+    "post_id": "1920842954802282_1639368608230465",
+    "title": "iPhone âm thầm gắn watermark AI vô hình lên ảnh của bạn",
+    "summary": "Theo Macworld, iPhone hiện gắn watermark AI vô hình lên ảnh người dùng. Dữ liệu gốc mới chỉ cung cấp phần mở đầu, nên chưa rõ chi tiết kỹ thuật, nhưng bài hứa hướng dẫn cách nhìn thấy các dấu này.",
+    "category": "Apple AI",
+    "visual_type": "announcement",
+    "source": "MacWorld",
+    "article_link": "https://www.macworld.com/article/3306508/your-iphone-puts-invisible-ai-watermarks-on-your-photos-now-heres-how-to-see-them.html",
+    "bullets": [
+      "🖼️ Theo Macworld, iPhone hiện đặt watermark AI vô hình lên ảnh người dùng.",
+      "👁️ Các dấu này không thấy được bằng mắt thường, nhưng bài viết hứa hướng dẫn cách xem chúng.",
+      "📱 Người chụp và chia sẻ ảnh bằng iPhone là nhóm chịu ảnh hưởng trực tiếp.",
+      "⚠️ Dữ liệu gốc bị cắt nên chưa rõ phiên bản iOS hay dòng máy áp dụng.",
+      "💬 Anh em thấy việc gắn watermark AI vô hình lên ảnh có hợp lý không, hay nên cho người dùng tự tắt?"
+    ],
+    "publish_time": "2026-12-04T20:16:19.139283",
     "performance": null
   }
 ]
