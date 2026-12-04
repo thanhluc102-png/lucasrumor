@@ -10224,12 +10224,12 @@
     ],
     "publish_time": "2026-11-30T05:58:45.667541",
     "performance": {
-      "reactions": 8,
+      "reactions": 10,
       "comments": 1,
       "comments_total": 2,
       "own_comments": 1,
       "shares": 1,
-      "score": 16
+      "score": 18
     }
   },
   {
@@ -10298,6 +10298,31 @@
       "💬 Anh em lái BMW hay Mini thấy app gốc này có tiện hơn CarPlay không?"
     ],
     "publish_time": "2026-12-03T17:47:14.423671",
+    "performance": {
+      "reactions": 1,
+      "comments": 0,
+      "comments_total": 1,
+      "own_comments": 1,
+      "shares": 0,
+      "score": 1
+    }
+  },
+  {
+    "post_id": "1920842954802282_1638808234953169",
+    "title": "Proton Mail trên iPhone cho tìm kiếm nội dung email mã hóa: Có thật sự an toàn?",
+    "summary": "Proton Mail bắt đầu triển khai tìm kiếm toàn văn nội dung email trên app iPhone và Android. Người dùng giờ có thể tìm trong cả phần thân thư mã hóa, không chỉ tiêu đề hay người gửi như trước.",
+    "category": "Tin nóng",
+    "visual_type": "announcement",
+    "source": "MacRumors",
+    "article_link": "https://www.macrumors.com/2026/12/03/proton-maili-iphone-app-encrypted-search/",
+    "bullets": [
+      "🔍 Proton Mail triển khai tìm kiếm nội dung email trên app iPhone và Android.",
+      "🔐 Tính năng áp dụng cho email mã hóa, điểm mạnh cốt lõi của dịch vụ.",
+      "📱 Người dùng iPhone có thể tìm trong toàn bộ nội dung thư, không chỉ tiêu đề.",
+      "📰 Proton đã công bố tính năng trên blog chính thức; chi tiết kỹ thuật chưa được nêu trong bản tin gốc.",
+      "💬 Anh em có hay tìm lại mail cũ trên điện thoại không, tính năng này có đáng dùng không?"
+    ],
+    "publish_time": "2026-12-04T10:06:18.189596",
     "performance": null
   }
 ]
