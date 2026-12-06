@@ -10398,6 +10398,31 @@
       "💬 Bạn có dám để iPhone thay hẳn bằng lái xe trong ví không?"
     ],
     "publish_time": "2026-12-05T16:47:57.105604",
+    "performance": {
+      "reactions": 0,
+      "comments": 0,
+      "comments_total": 1,
+      "own_comments": 1,
+      "shares": 0,
+      "score": 0
+    }
+  },
+  {
+    "post_id": "1920842954802282_1640799311420728",
+    "title": "WhatsApp siết chặt xác minh username: Spam trên iPhone hết đất sống?",
+    "summary": "WhatsApp đang nâng cấp quy trình xác minh cho tính năng username còn khá mới, thêm lớp bảo vệ chống spam. Người dùng được lợi hơn về quyền riêng tư và giảm tin nhắn rác, nhưng chi tiết kỹ thuật chưa được công bố đầy đủ.",
+    "category": "Tin nóng",
+    "visual_type": "announcement",
+    "source": "MacRumors",
+    "article_link": "https://www.macrumors.com/2026/12/04/whatsapp-strengthens-spam-protection-usernames/",
+    "bullets": [
+      "🛡️ WhatsApp tăng cường quy trình xác minh quan trọng cho tính năng username để chống spam.",
+      "🆕 Username là tính năng tương đối mới, WhatsApp đã bắt đầu triển khai trước đó.",
+      "🔒 Người dùng được lợi: bảo vệ riêng tư tốt hơn và giảm tin nhắn rác từ người lạ.",
+      "⏳ Chi tiết kỹ thuật và mốc triển khai cụ thể chưa được nêu trong dữ liệu gốc.",
+      "💬 Anh em có sẵn sàng dùng username thay số điện thoại để tránh spam không?"
+    ],
+    "publish_time": "2026-12-06T01:27:40.574097",
     "performance": null
   }
 ]
