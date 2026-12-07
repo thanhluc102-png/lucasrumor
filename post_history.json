@@ -10449,12 +10449,12 @@
     ],
     "publish_time": "2026-12-06T12:52:28.969668",
     "performance": {
-      "reactions": 26,
+      "reactions": 53,
       "comments": 0,
       "comments_total": 1,
       "own_comments": 1,
       "shares": 0,
-      "score": 26
+      "score": 53
     }
   },
   {
@@ -10474,12 +10474,12 @@
     ],
     "publish_time": "2026-12-06T22:37:32.649340",
     "performance": {
-      "reactions": 1,
+      "reactions": 2,
       "comments": 1,
       "comments_total": 2,
       "own_comments": 1,
       "shares": 0,
-      "score": 4
+      "score": 5
     }
   },
   {
@@ -10498,6 +10498,31 @@
       "💬 Anh em có sẵn sàng đổi sang phụ kiện giả da thay cho TechWoven không?"
     ],
     "publish_time": "2026-12-07T06:00:43.365348",
+    "performance": {
+      "reactions": 0,
+      "comments": 0,
+      "comments_total": 1,
+      "own_comments": 1,
+      "shares": 0,
+      "score": 0
+    }
+  },
+  {
+    "post_id": "1920842954802282_1643087501191909",
+    "title": "Apple ra gói trả góp mới: Trễ hạn là iPhone bị 'khóa chân'?",
+    "summary": "Macworld đưa tin Apple vừa công bố kế hoạch tài chính mới cho iPhone, trong đó người mua trả góp nếu trễ một kỳ thanh toán có thể bị hạn chế chức năng máy. Dữ liệu gốc hiện chỉ có phần mở đầu bài viết.",
+    "category": "Tin nóng",
+    "visual_type": "announcement",
+    "source": "MacWorld",
+    "article_link": "https://www.macworld.com/article/3307667/apples-new-finance-plan-cripples-your-iphone-if-you-miss-a-payment.html",
+    "bullets": [
+      "📢 Apple công bố kế hoạch tài chính mới cho iPhone vào thứ Hai, theo Macworld.",
+      "⚠️ Tiêu đề cảnh báo iPhone có thể bị 'tê liệt' nếu người mua trễ một kỳ thanh toán.",
+      "👥 Người mua trả góp là nhóm chịu ảnh hưởng trực tiếp nhất.",
+      "📄 Dữ liệu gốc bị cắt nên chưa rõ lãi suất, thời hạn, khu vực áp dụng hay mức hạn chế cụ thể.",
+      "💬 Anh em thấy chính sách khóa máy khi trễ hạn có hợp lý không?"
+    ],
+    "publish_time": "2026-12-07T21:21:52.404838",
     "performance": null
   }
 ]
