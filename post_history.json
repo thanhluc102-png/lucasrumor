@@ -10623,6 +10623,31 @@
       "💬 Thành phố của bạn đã có Look Around hay Flyover chưa, và bạn có hay dùng không?"
     ],
     "publish_time": "2026-12-10T02:20:30.351252",
+    "performance": {
+      "reactions": 0,
+      "comments": 0,
+      "comments_total": 1,
+      "own_comments": 1,
+      "shares": 0,
+      "score": 0
+    }
+  },
+  {
+    "post_id": "1920842954802282_1646857830814876",
+    "title": "Camera và chuông cửa Philips Hue có dây cuối cùng đã chơi được với Apple Home",
+    "summary": "Philips Hue tung bản cập nhật firmware đưa hỗ trợ Apple Home cho dòng camera và chuông cửa có dây Hue Secure. Chủ nhà dùng iPhone, iPad có thể xem và quản lý thiết bị ngay trong ứng dụng Home.",
+    "category": "Tin nóng",
+    "visual_type": "announcement",
+    "source": "MacRumors",
+    "article_link": "https://www.macrumors.com/2026/12/10/philips-hue-cameras-doorbell-with-apple-home/",
+    "bullets": [
+      "📹 Firmware mới mang hỗ trợ Apple Home cho camera Hue Secure loại có dây",
+      "🔔 Chuông cửa Hue Secure có dây cũng được cập nhật tương thích Apple Home",
+      "📱 Người dùng iPhone, iPad có thể gom thiết bị an ninh vào ứng dụng Home",
+      "⏳ Bản cập nhật đang được phát hành dần, nên có thể chưa hiện ngay trên mọi thiết bị",
+      "💬 Bạn có sẵn sàng chuyển camera nhà mình sang Apple Home không?"
+    ],
+    "publish_time": "2026-12-10T19:12:32.864328",
     "performance": null
   }
 ]
