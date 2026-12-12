@@ -10674,12 +10674,12 @@
     ],
     "publish_time": "2026-12-12T04:38:15.430028",
     "performance": {
-      "reactions": 0,
+      "reactions": 1,
       "comments": 0,
       "comments_total": 1,
       "own_comments": 1,
       "shares": 0,
-      "score": 0
+      "score": 1
     }
   },
   {
@@ -10698,6 +10698,31 @@
       "💬 Anh em có chịu bỏ phí phòng gym cá nhân để để iPhone lên giáo án tập không?"
     ],
     "publish_time": "2026-12-12T05:01:29.329836",
+    "performance": {
+      "reactions": 0,
+      "comments": 0,
+      "comments_total": 1,
+      "own_comments": 1,
+      "shares": 0,
+      "score": 0
+    }
+  },
+  {
+    "post_id": "1920842954802282_1649490943884898",
+    "title": "Hackintosh có thể hồi sinh nhờ dự án ARM: Mac tự lắp sống lại?",
+    "summary": "Một dự án ARM mới cho thấy Hackintosh, tức máy tự lắp chạy macOS, có thể trở lại. Tuy vậy, bản tin gốc bị cắt ngắn nên chưa có số liệu cụ thể, cấu hình hay mốc thời gian chính thức.",
+    "category": "MacBook",
+    "visual_type": "announcement",
+    "source": "MacWorld",
+    "article_link": "https://www.macworld.com/article/3311750/arm-project-shows-how-the-hackintosh-could-make-a-comeback.html",
+    "bullets": [
+      "🖥️ Dự án ARM cho thấy Hackintosh có thể hồi sinh, theo Macworld.",
+      "🔧 Hackintosh là các máy không phải của Apple nhưng chạy macOS.",
+      "⚠️ Dữ liệu gốc bị cắt nên chưa rõ tên dự án, cấu hình hay mốc thời gian.",
+      "📌 Điểm đáng chú ý là hướng đi dựa trên ARM, không còn gắn với nền tảng cũ.",
+      "💬 Anh em có muốn Hackintosh quay lại trên ARM, hay thấy mua MacBook chính hãng vẫn yên tâm hơn?"
+    ],
+    "publish_time": "2026-12-12T23:40:10.013139",
     "performance": null
   }
 ]
