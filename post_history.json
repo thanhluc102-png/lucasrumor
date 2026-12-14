@@ -10749,12 +10749,12 @@
     ],
     "publish_time": "2026-12-13T11:31:14.232133",
     "performance": {
-      "reactions": 0,
+      "reactions": 1,
       "comments": 0,
       "comments_total": 1,
       "own_comments": 1,
       "shares": 0,
-      "score": 0
+      "score": 1
     }
   },
   {
@@ -10773,6 +10773,31 @@
       "💬 Anh em có chịu chơi game trên Apple TV không, hay vẫn để cho PS5 và Switch?"
     ],
     "publish_time": "2026-12-14T03:09:43.190986",
+    "performance": {
+      "reactions": 1,
+      "comments": 0,
+      "comments_total": 1,
+      "own_comments": 1,
+      "shares": 0,
+      "score": 1
+    }
+  },
+  {
+    "post_id": "1920842954802282_1651735260327133",
+    "title": "iPhone Duo kéo app giả vật lý quay lại: Bạn mê hay chê?",
+    "summary": "Sau khi iPhone Duo ra mắt, làn sóng app thiết kế skeuomorphic bùng nổ trên iPhone và iPad. MacStories điểm danh 5 app yêu thích: TypeDraw, Fenlin, Deck-Man, Stations và Ripple Player.",
+    "category": "iPhone",
+    "visual_type": "announcement",
+    "source": "MacStories",
+    "article_link": "https://www.macstories.net/reviews/my-favorite-skeuomorphic-iphone-duo-apps/",
+    "bullets": [
+      "📱 iPhone Duo được MacStories nhắc là chất xúc tác khiến xu hướng skeuomorphic tăng tốc.",
+      "🎨 Skeuomorphic đã hồi sinh trên cả iPhone và iPad ngay từ trước khi Duo ra mắt.",
+      "🧩 5 app được điểm danh: TypeDraw, Fenlin, Deck-Man, Stations, Ripple Player.",
+      "📝 Bài gốc chỉ nêu phần mở đầu, chưa có chi tiết giá hay tính năng từng app.",
+      "💬 Anh em thấy giao diện giả vật lý quay lại có đáng mừng không, hay chỉ là hoài niệm nhất thời?"
+    ],
+    "publish_time": "2026-12-14T20:28:39.018105",
     "performance": null
   }
 ]
