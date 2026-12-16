@@ -10823,6 +10823,31 @@
       "💬 Anh em thấy linh kiện gốm có đáng để trả thêm tiền cho iPhone kỷ niệm không?"
     ],
     "publish_time": "2026-12-15T18:09:38.748614",
+    "performance": {
+      "reactions": 4,
+      "comments": 1,
+      "comments_total": 2,
+      "own_comments": 1,
+      "shares": 0,
+      "score": 7
+    }
+  },
+  {
+    "post_id": "1920842954802282_1653443893489603",
+    "title": "Magic Mouse, Keyboard, Trackpad vừa có firmware mới: Mac của bạn đã cập nhật chưa?",
+    "summary": "Apple vừa phát hành firmware mới cho nhóm phụ kiện Magic dành cho Mac, gồm Magic Mouse (USB-C), Magic Keyboard và Magic Trackpad. Người dùng Mac nên kiểm tra bản cập nhật cho phụ kiện của mình.",
+    "category": "Tin nóng",
+    "visual_type": "announcement",
+    "source": "MacRumors",
+    "article_link": "https://www.macrumors.com/2026/12/15/magic-accessories-new-firmware/",
+    "bullets": [
+      "🖱️ Magic Mouse (USB-C) nằm trong danh sách phụ kiện được cập nhật firmware mới.",
+      "⌨️ Magic Keyboard và Magic Trackpad cũng nhận bản firmware mới cùng đợt.",
+      "💻 Nhóm phụ kiện này dành cho người dùng Mac, nên ai đang dùng bộ Magic nên kiểm tra cập nhật.",
+      "📄 Nguồn gốc chưa nêu rõ số phiên bản hay nội dung thay đổi trong đoạn trích.",
+      "💬 Anh em đã cập nhật firmware cho phụ kiện Magic chưa, có thấy khác biệt nào không?"
+    ],
+    "publish_time": "2026-12-16T09:06:10.466933",
     "performance": null
   }
 ]
