@@ -10874,12 +10874,12 @@
     ],
     "publish_time": "2026-12-16T20:45:28.338370",
     "performance": {
-      "reactions": 0,
+      "reactions": 1,
       "comments": 0,
       "comments_total": 1,
       "own_comments": 1,
       "shares": 0,
-      "score": 0
+      "score": 1
     }
   },
   {
@@ -10898,6 +10898,31 @@
       "💬 Anh em thấy Apple Arcade có đáng tiền trong gói Apple One không?"
     ],
     "publish_time": "2026-12-17T04:33:02.242398",
+    "performance": {
+      "reactions": 0,
+      "comments": 0,
+      "comments_total": 1,
+      "own_comments": 1,
+      "shares": 0,
+      "score": 0
+    }
+  },
+  {
+    "post_id": "1920842954802282_1654844440016215",
+    "title": "Vision Pro có thật sự đã 'chết'? Dấu hiệu ngày càng rõ",
+    "summary": "Macworld đặt câu hỏi liệu Vision Pro đã thất bại hay chưa, khi nhiều dấu hiệu cho thấy Apple đang giảm nhịp đầu tư vào kính thực tế hỗn hợp này. Lưu ý: dữ liệu gốc chỉ có phần mở đầu, chưa có số liệu cụ thể.",
+    "category": "Tin nóng",
+    "visual_type": "announcement",
+    "source": "MacWorld",
+    "article_link": "https://www.macworld.com/article/3315364/is-vision-pro-dead-it-sure-seems-like-it.html",
+    "bullets": [
+      "🥽 Macworld đặt thẳng câu hỏi: Vision Pro đã 'chết' chưa?",
+      "📉 Tác giả cho rằng nhiều dấu hiệu cho thấy câu trả lời có thể là có",
+      "⚠️ Dữ liệu gốc bị cắt, chưa có số liệu doanh số hay mốc thời gian cụ thể",
+      "📌 Vision Pro không thuộc iPhone/MacBook/iPad nên chỉ là lựa chọn tạm thời",
+      "💬 Anh em nghĩ Apple nên tiếp tục hay bỏ Vision Pro để tập trung iPhone, Mac, iPad?"
+    ],
+    "publish_time": "2026-12-17T14:51:20.229641",
     "performance": null
   }
 ]
