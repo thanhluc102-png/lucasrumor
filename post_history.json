@@ -10998,6 +10998,31 @@
       "💬 Sản phẩm Apple nào bị khai tử năm nay khiến bạn tiếc nhất?"
     ],
     "publish_time": "2026-12-18T10:18:34.665895",
+    "performance": {
+      "reactions": 1,
+      "comments": 0,
+      "comments_total": 1,
+      "own_comments": 1,
+      "shares": 0,
+      "score": 1
+    }
+  },
+  {
+    "post_id": "1920842954802282_1656088073225185",
+    "title": "ChatGPT Voice trên iPhone vừa biết \"nhìn\" màn hình và camera: Siri còn chỗ đứng?",
+    "summary": "OpenAI cập nhật ChatGPT Voice với GPT-Live trên iPhone, bổ sung hai tính năng còn thiếu lúc ra mắt là video trực tiếp và chia sẻ màn hình. ChatGPT giờ có thể theo dõi những gì bạn đang xem hoặc thao tác.",
+    "category": "Apple AI",
+    "visual_type": "announcement",
+    "source": "9to5Mac",
+    "article_link": "https://9to5mac.com/2026/12/18/chatgpt-voice-iphone-gpt-live-video-screen-sharing/",
+    "bullets": [
+      "📹 GPT-Live trên iPhone giờ hỗ trợ video trực tiếp qua camera",
+      "📱 Chia sẻ màn hình giúp ChatGPT theo dõi thao tác của bạn theo thời gian thực",
+      "🛠️ Cả hai tính năng đều thiếu ở bản ra mắt đầu tiên, nay mới được bổ sung",
+      "🔄 Được đưa vào bản cập nhật ChatGPT Voice do OpenAI công bố hôm nay",
+      "💬 Anh em sẽ dùng ChatGPT Voice thay Siri chứ, hay vẫn trung thành với trợ lý của Apple?"
+    ],
+    "publish_time": "2026-12-18T17:21:50.760627",
     "performance": null
   }
 ]
