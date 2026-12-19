@@ -11123,6 +11123,31 @@
       "💬 Anh em thấy thanh chat kiểu Liquid Glass của WhatsApp có đẹp và tiện hơn bản cũ không?"
     ],
     "publish_time": "2026-12-19T16:29:49.700582",
+    "performance": {
+      "reactions": 0,
+      "comments": 0,
+      "comments_total": 1,
+      "own_comments": 1,
+      "shares": 0,
+      "score": 0
+    }
+  },
+  {
+    "post_id": "1920842954802282_1657372443096748",
+    "title": "Claude cho iOS có widget cá nhân: iPhone sắp thành sân chơi AI?",
+    "summary": "MacStories xem xét kỹ tính năng widget cá nhân của Claude trên iOS. Ba tuần trước, Claude cho Mac đã cho phép tạo ứng dụng thực chất là giao diện HTML đặt trong lớp vỏ Electron, và tác giả đã dự đoán bước tiếp theo.",
+    "category": "Apple AI",
+    "visual_type": "announcement",
+    "source": "MacStories",
+    "article_link": "https://www.macstories.net/ios/a-closer-look-at-claudes-personal-widgets-for-ios/",
+    "bullets": [
+      "📱 Claude đưa widget cá nhân lên iOS, mở rộng từ ý tưởng đã thấy trên Mac.",
+      "🖥️ Ba tuần trước, Claude cho Mac cho phép tạo ứng dụng là giao diện HTML trong lớp vỏ Electron.",
+      "🔮 Tác giả MacStories từng dự đoán bước đi này sẽ sớm lan sang nền tảng khác.",
+      "🧩 Hướng đi chung: AI giúp người dùng tự tạo công cụ cá nhân thay vì chỉ trò chuyện.",
+      "💬 Anh em có muốn tự làm widget bằng AI cho iPhone không, hay vẫn thích app có sẵn hơn?"
+    ],
+    "publish_time": "2026-12-19T22:45:54.003635",
     "performance": null
   }
 ]
