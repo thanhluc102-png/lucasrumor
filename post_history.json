@@ -11148,6 +11148,31 @@
       "💬 Anh em có muốn tự làm widget bằng AI cho iPhone không, hay vẫn thích app có sẵn hơn?"
     ],
     "publish_time": "2026-12-19T22:45:54.003635",
+    "performance": {
+      "reactions": 0,
+      "comments": 0,
+      "comments_total": 1,
+      "own_comments": 1,
+      "shares": 0,
+      "score": 0
+    }
+  },
+  {
+    "post_id": "1920842954802282_1657560356411290",
+    "title": "Siri sắp lột xác thành AI agent trên iPhone: Đủ để lội ngược dòng?",
+    "summary": "Tin tuyển dụng mới cho thấy đội ngũ Siri của Apple đang xây dựng 'thế hệ agent tiếp theo' chạy trực tiếp trên thiết bị như iPhone. Siri có thể không chỉ trả lời mà còn tự thực hiện tác vụ.",
+    "category": "Apple AI",
+    "visual_type": "announcement",
+    "source": "9to5Mac",
+    "article_link": "https://9to5mac.com/2026/12/19/apple-siri-ai-agents-on-device/",
+    "bullets": [
+      "🧠 Apple đăng tin tuyển dụng nói đội Siri đang 'building the next generation of agents'.",
+      "📱 Các AI agent này được thiết kế để chạy trên thiết bị như iPhone.",
+      "⚙️ Hướng đi mới: Siri có thể chuyển từ trả lời câu hỏi sang chủ động xử lý tác vụ.",
+      "⏳ Chưa có thông tin về ngày ra mắt hay phiên bản iOS hỗ trợ.",
+      "💬 Anh em mong Siri làm được việc gì nhất khi trở thành agent?"
+    ],
+    "publish_time": "2026-12-20T03:31:39.574929",
     "performance": null
   }
 ]
