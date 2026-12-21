@@ -11274,12 +11274,12 @@
     ],
     "publish_time": "2026-12-21T03:51:28.640186",
     "performance": {
-      "reactions": 7,
-      "comments": 3,
-      "comments_total": 4,
+      "reactions": 14,
+      "comments": 4,
+      "comments_total": 5,
       "own_comments": 1,
-      "shares": 0,
-      "score": 16
+      "shares": 2,
+      "score": 36
     }
   },
   {
@@ -11298,6 +11298,31 @@
       "💬 Nếu Apple ra iPhone gập thật, anh em có bỏ máy thẳng để chuyển sang không?"
     ],
     "publish_time": "2026-12-21T11:30:11.338340",
+    "performance": {
+      "reactions": 1,
+      "comments": 0,
+      "comments_total": 1,
+      "own_comments": 1,
+      "shares": 0,
+      "score": 1
+    }
+  },
+  {
+    "post_id": "1920842954802282_1659436712890321",
+    "title": "Apple vá gấp lỗ hổng mạng nghiêm trọng: iPhone, Mac của bạn đã an toàn chưa?",
+    "summary": "Apple vừa tung loạt bản cập nhật phần mềm cho iPhone và Mac để vá một lỗ hổng mạng nghiêm trọng. Người dùng nên cập nhật sớm để giảm nguy cơ bị tấn công qua kết nối mạng.",
+    "category": "Tin nóng",
+    "visual_type": "announcement",
+    "source": "MacWorld",
+    "article_link": "https://www.macworld.com/article/3319163/apple-patches-serious-network-flaw-with-slew-of-iphone-mac-software-updates.html",
+    "bullets": [
+      "🛡️ Apple tung nhiều bản cập nhật cùng lúc cho cả iPhone và Mac để vá một lỗ hổng mạng nghiêm trọng.",
+      "🌐 Đây là lỗi liên quan đến kết nối mạng, nên rủi ro cao hơn khi dùng Wi-Fi công cộng.",
+      "⚙️ Cập nhật tại: Cài đặt > Cài đặt chung > Cập nhật phần mềm (iPhone) hoặc Cài đặt hệ thống (Mac).",
+      "📄 Dữ liệu gốc bị cắt nên chưa rõ mã CVE, số bản cập nhật hay dòng máy bị ảnh hưởng.",
+      "💬 Anh em đã cập nhật bản vá mới nhất chưa, hay vẫn đang chần chừ vì sợ lỗi vặt?"
+    ],
+    "publish_time": "2026-12-21T20:46:03.723953",
     "performance": null
   }
 ]
