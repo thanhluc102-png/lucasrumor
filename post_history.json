@@ -11199,12 +11199,12 @@
     ],
     "publish_time": "2026-12-20T09:54:49.904155",
     "performance": {
-      "reactions": 0,
+      "reactions": 1,
       "comments": 0,
       "comments_total": 1,
       "own_comments": 1,
       "shares": 1,
-      "score": 5
+      "score": 6
     }
   },
   {
@@ -11224,12 +11224,12 @@
     ],
     "publish_time": "2026-12-20T16:47:00.913052",
     "performance": {
-      "reactions": 1,
+      "reactions": 2,
       "comments": 0,
       "comments_total": 1,
       "own_comments": 1,
       "shares": 0,
-      "score": 1
+      "score": 2
     }
   },
   {
@@ -11248,6 +11248,31 @@
       "💬 Anh em thấy iOS có cần đập đi xây lại cho AI agent không, hay cứ cải tiến dần là đủ?"
     ],
     "publish_time": "2026-12-20T23:02:46.763894",
+    "performance": {
+      "reactions": 3,
+      "comments": 0,
+      "comments_total": 1,
+      "own_comments": 1,
+      "shares": 0,
+      "score": 3
+    }
+  },
+  {
+    "post_id": "1920842954802282_1658660432967949",
+    "title": "Hạn chót hôm nay: Mua iPhone nào được chia 250 triệu USD?",
+    "summary": "Hôm nay 21/12/2026 là hạn cuối nộp đơn nhận bồi thường từ thỏa thuận 250 triệu USD của Apple về việc trì hoãn Siri và Apple Intelligence. Ai mua một trong 7 mẫu iPhone đủ điều kiện có thể nộp yêu cầu.",
+    "category": "Tin nóng",
+    "visual_type": "stat",
+    "source": "9to5Mac",
+    "article_link": "https://9to5mac.com/2026/12/20/apple-siri-settlement-claim-deadline/",
+    "bullets": [
+      "💰 Quỹ thỏa thuận của Apple có tổng giá trị 250 triệu USD.",
+      "📱 Chỉ người mua một trong 7 mẫu iPhone đủ điều kiện mới được nộp đơn.",
+      "⏰ Hạn chót là hôm nay, thứ Hai 21/12/2026.",
+      "🤖 Nguyên nhân: Siri và Apple Intelligence ra mắt chậm so với quảng bá.",
+      "💬 Anh em đã nộp đơn chưa, và khoản bồi thường này có xứng với lời hứa AI ban đầu không?"
+    ],
+    "publish_time": "2026-12-21T03:51:28.640186",
     "performance": null
   }
 ]
