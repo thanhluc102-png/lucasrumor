@@ -11274,12 +11274,12 @@
     ],
     "publish_time": "2026-12-21T03:51:28.640186",
     "performance": {
-      "reactions": 14,
-      "comments": 4,
-      "comments_total": 5,
+      "reactions": 21,
+      "comments": 5,
+      "comments_total": 6,
       "own_comments": 1,
-      "shares": 2,
-      "score": 36
+      "shares": 3,
+      "score": 51
     }
   },
   {
@@ -11323,6 +11323,31 @@
       "💬 Anh em đã cập nhật bản vá mới nhất chưa, hay vẫn đang chần chừ vì sợ lỗi vặt?"
     ],
     "publish_time": "2026-12-21T20:46:03.723953",
+    "performance": {
+      "reactions": 0,
+      "comments": 0,
+      "comments_total": 1,
+      "own_comments": 1,
+      "shares": 0,
+      "score": 0
+    }
+  },
+  {
+    "post_id": "1920842954802282_1659781742855818",
+    "title": "iOS 27 sửa Find My: Chia sẻ vị trí giờ tự chọn thời hạn",
+    "summary": "iOS 27 nâng cấp ứng dụng Find My trên iPhone, trong đó có tính năng chia sẻ vị trí với thời hạn tùy chỉnh. Người dùng chủ động hơn về quyền riêng tư, không còn phải nhớ tắt thủ công.",
+    "category": "Tin nóng",
+    "visual_type": "announcement",
+    "source": "9to5Mac",
+    "article_link": "https://9to5mac.com/2026/12/21/ios-27s-find-my-app-adds-convenient-feature-ive-long-wished-for/",
+    "bullets": [
+      "📍 Find My trên iOS 27 được bổ sung chia sẻ vị trí với thời lượng tùy chỉnh",
+      "🔒 Có thêm nhiều cách mới để ẩn vị trí, theo bài 9to5Mac ngày 29/09/2026",
+      "📱 Tính năng áp dụng cho iPhone chạy iOS 27, nằm trong gói nhiều cải tiến của bản cập nhật",
+      "⏳ Dữ liệu gốc chưa nêu rõ các mốc thời hạn cụ thể có thể chọn",
+      "💬 Anh em thấy tính năng đặt thời hạn chia sẻ vị trí có thực sự cần thiết không?"
+    ],
+    "publish_time": "2026-12-22T05:25:46.928143",
     "performance": null
   }
 ]
