@@ -11274,12 +11274,12 @@
     ],
     "publish_time": "2026-12-21T03:51:28.640186",
     "performance": {
-      "reactions": 21,
-      "comments": 5,
-      "comments_total": 6,
+      "reactions": 25,
+      "comments": 6,
+      "comments_total": 7,
       "own_comments": 1,
-      "shares": 3,
-      "score": 51
+      "shares": 4,
+      "score": 63
     }
   },
   {
@@ -11348,6 +11348,30 @@
       "💬 Anh em thấy tính năng đặt thời hạn chia sẻ vị trí có thực sự cần thiết không?"
     ],
     "publish_time": "2026-12-22T05:25:46.928143",
+    "performance": {
+      "reactions": 2,
+      "comments": 0,
+      "comments_total": 1,
+      "own_comments": 1,
+      "shares": 0,
+      "score": 2
+    }
+  },
+  {
+    "post_id": "1920842954802282_1660414799459179",
+    "title": "Chạy iOS trên điện thoại Android nhờ AI: Có thật không?",
+    "summary": "Macworld thử dùng AI để chạy giao diện iOS trên điện thoại Android. Nội dung gốc được cung cấp rất ngắn, bị cắt sau câu mở đầu nên chưa rõ cách làm, thiết bị thử và mức độ hoạt động.",
+    "category": "Tin nóng",
+    "visual_type": "announcement",
+    "source": "MacWorld",
+    "article_link": "https://www.macworld.com/article/3319125/im-running-ios-on-my-android-phone-thanks-to-ai-and-now-i-question-everything.html",
+    "bullets": [
+      "📰 Nguồn tin: Macworld, bài có tiêu đề về việc chạy iOS trên điện thoại Android.",
+      "🤖 Điểm mấu chốt: AI được dùng như công cụ hỗ trợ để tạo trải nghiệm iOS trên máy Android.",
+      "⚠️ Dữ liệu gốc bị cắt nên chưa rõ thiết bị thử, cách thực hiện và độ ổn định.",
+      "💬 Anh em thấy Android mô phỏng iOS có thể thay thế iPhone thật không?"
+    ],
+    "publish_time": "2026-12-22T15:32:35.732643",
     "performance": null
   }
 ]
