@@ -11447,6 +11447,31 @@
       "💬 Anh em có sẵn sàng đổi sang iPhone Duo màn hình trong để làm việc không?"
     ],
     "publish_time": "2026-12-23T15:29:24.424700",
+    "performance": {
+      "reactions": 0,
+      "comments": 0,
+      "comments_total": 1,
+      "own_comments": 1,
+      "shares": 0,
+      "score": 0
+    }
+  },
+  {
+    "post_id": "1920842954802282_1661812992652693",
+    "title": "Lỗ hổng TLS tồn tại 8 năm vừa được Apple vá: Bạn đã cập nhật chưa?",
+    "summary": "Các bản cập nhật mới nhất của Apple vừa vá một lỗ hổng TLS đã tồn tại suốt 8 năm. Người dùng iPhone, iPad và Mac nên cập nhật sớm để đóng lỗ hổng bảo mật này.",
+    "category": "Tin nóng",
+    "visual_type": "stat",
+    "source": "MacWorld",
+    "article_link": "https://www.macworld.com/article/3320525/apples-latest-updates-fix-a-tls-hole-thats-been-around-for-8-years.html",
+    "bullets": [
+      "🔐 Lỗ hổng nằm ở TLS, giao thức mã hóa bảo vệ kết nối an toàn trên internet.",
+      "⏳ Lỗi tồn tại khoảng 8 năm trước khi được vá trong các bản cập nhật mới nhất.",
+      "📱 Người dùng iPhone, iPad và Mac nên cập nhật sớm qua Cài đặt > Cài đặt chung > Cập nhật phần mềm.",
+      "⚠️ Nguồn gốc chưa nêu rõ mã CVE hay mức độ nghiêm trọng, cần theo dõi ghi chú bảo mật chính thức của Apple.",
+      "💬 Lỗ hổng nằm im 8 năm mới bị vá, anh em còn tin vào độ an toàn của Apple không?"
+    ],
+    "publish_time": "2026-12-23T21:02:38.759775",
     "performance": null
   }
 ]
