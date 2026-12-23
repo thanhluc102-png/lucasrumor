@@ -11274,12 +11274,12 @@
     ],
     "publish_time": "2026-12-21T03:51:28.640186",
     "performance": {
-      "reactions": 25,
+      "reactions": 27,
       "comments": 6,
       "comments_total": 7,
       "own_comments": 1,
       "shares": 4,
-      "score": 63
+      "score": 65
     }
   },
   {
@@ -11422,6 +11422,31 @@
       "💬 Anh em sẽ chờ iPad Air OLED năm 2027 hay xuống tiền luôn bản LCD M4 hiện tại?"
     ],
     "publish_time": "2026-12-23T04:41:04.893098",
+    "performance": {
+      "reactions": 1,
+      "comments": 0,
+      "comments_total": 1,
+      "own_comments": 1,
+      "shares": 0,
+      "score": 1
+    }
+  },
+  {
+    "post_id": "1920842954802282_1661550149345644",
+    "title": "iPhone Duo dùng gần 2 tháng: Năng suất tăng vọt, đáng xuống tiền?",
+    "summary": "Tác giả MacStories dùng iPhone Duo gần hai tháng và cho biết thiết bị này giúp làm việc hiệu quả hơn ở nhiều nơi nhờ thiết kế linh hoạt và màn hình trong, đồng thời chia sẻ các ứng dụng năng suất yêu thích trong phần 2.",
+    "category": "iPhone",
+    "visual_type": "announcement",
+    "source": "MacStories",
+    "article_link": "https://www.macstories.net/roundups/my-favorite-iphone-duo-productivity-apps-vol-2/",
+    "bullets": [
+      "⏱️ Tác giả đã dùng iPhone Duo gần 2 tháng và vẫn cực kỳ hài lòng",
+      "🚀 Thiết bị giúp tăng năng suất, làm việc được ở nhiều địa điểm hơn",
+      "🖥️ Màn hình bên trong cùng thiết kế linh hoạt là điểm cộng lớn nhất",
+      "📲 Bài là phần 2 trong loạt giới thiệu app năng suất yêu thích trên máy",
+      "💬 Anh em có sẵn sàng đổi sang iPhone Duo màn hình trong để làm việc không?"
+    ],
+    "publish_time": "2026-12-23T15:29:24.424700",
     "performance": null
   }
 ]
