@@ -11522,6 +11522,31 @@
       "💬 Anh em thấy ứng dụng nào xứng đáng giành giải iPhone App of the Year 2026 hơn (Not Boring) Camera?"
     ],
     "publish_time": "2026-12-24T15:24:36.737371",
+    "performance": {
+      "reactions": 1,
+      "comments": 0,
+      "comments_total": 1,
+      "own_comments": 1,
+      "shares": 0,
+      "score": 1
+    }
+  },
+  {
+    "post_id": "1920842954802282_1662919852542007",
+    "title": "WhatsApp trên iPhone chặn được cả máy tính lượng tử: Chat có thật sự an toàn?",
+    "summary": "WhatsApp tuần này công bố bổ sung mã hóa kháng lượng tử cho các cuộc trò chuyện 1-1 trên iPhone, Android và web. Công ty mẹ Meta chia sẻ chi tiết kỹ thuật trên blog kỹ thuật tháng 12/2026.",
+    "category": "Tin nóng",
+    "visual_type": "announcement",
+    "source": "MacRumors",
+    "article_link": "https://www.macrumors.com/2026/12/24/whatsapp-rolls-out-quantum-resistant-encryption/",
+    "bullets": [
+      "🔐 WhatsApp bổ sung mã hóa kháng lượng tử cho các cuộc trò chuyện một-một.",
+      "📱 Có mặt trên iPhone, Android và bản web, không giới hạn riêng nền tảng nào.",
+      "🛠️ Meta công bố chi tiết kỹ thuật trên blog engineering vào tháng 12/2026.",
+      "⚠️ Nguồn tin hiện chỉ nhắc chat 1-1, chưa nói rõ về nhóm chat hay cuộc gọi.",
+      "💬 Anh em có tin mã hóa kháng lượng tử đủ để yên tâm nhắn tin nhạy cảm trên iPhone không?"
+    ],
+    "publish_time": "2026-12-24T21:00:57.667312",
     "performance": null
   }
 ]
