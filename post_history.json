@@ -11473,12 +11473,12 @@
     ],
     "publish_time": "2026-12-23T21:02:38.759775",
     "performance": {
-      "reactions": 0,
+      "reactions": 1,
       "comments": 0,
       "comments_total": 1,
       "own_comments": 1,
       "shares": 0,
-      "score": 0
+      "score": 1
     }
   },
   {
@@ -11497,6 +11497,31 @@
       "💬 Anh em thấy việc xác minh tuổi trên App Store có hợp lý không, hay quá phiền?"
     ],
     "publish_time": "2026-12-24T04:46:55.022182",
+    "performance": {
+      "reactions": 2,
+      "comments": 0,
+      "comments_total": 1,
+      "own_comments": 1,
+      "shares": 1,
+      "score": 7
+    }
+  },
+  {
+    "post_id": "1920842954802282_1662649505902375",
+    "title": "App Store Awards 2026 gọi tên 17 ứng dụng: iPhone, iPad chọn ai?",
+    "summary": "Apple công bố 17 người thắng giải App Store Awards 2026, chọn từ 45 ứng dụng và game lọt vào vòng chung kết. (Not Boring) Camera giành iPhone App of the Year, Mockup của Apprime đạt iPad App of the Year.",
+    "category": "Sự kiện",
+    "visual_type": "announcement",
+    "source": "MacStories",
+    "article_link": "https://www.macstories.net/news/apple-reveals-the-winners-of-the-2026-app-store-awards/",
+    "bullets": [
+      "🏆 Apple chọn 17 người thắng giải từ 45 ứng dụng và game lọt vào vòng chung kết.",
+      "📱 iPhone App of the Year 2026: (Not Boring) Camera của Not Boring Software LLC.",
+      "🖼️ iPad App of the Year 2026: Mockup của nhà phát triển Apprime.",
+      "🎮 Giải thưởng bao gồm cả ứng dụng lẫn game, trên tất cả các nền tảng của Apple.",
+      "💬 Anh em thấy ứng dụng nào xứng đáng giành giải iPhone App of the Year 2026 hơn (Not Boring) Camera?"
+    ],
+    "publish_time": "2026-12-24T15:24:36.737371",
     "performance": null
   }
 ]
