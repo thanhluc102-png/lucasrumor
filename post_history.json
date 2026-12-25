@@ -11523,12 +11523,12 @@
     ],
     "publish_time": "2026-12-24T15:24:36.737371",
     "performance": {
-      "reactions": 1,
+      "reactions": 2,
       "comments": 0,
       "comments_total": 1,
       "own_comments": 1,
       "shares": 0,
-      "score": 1
+      "score": 2
     }
   },
   {
@@ -11547,6 +11547,31 @@
       "💬 Anh em có tin mã hóa kháng lượng tử đủ để yên tâm nhắn tin nhạy cảm trên iPhone không?"
     ],
     "publish_time": "2026-12-24T21:00:57.667312",
+    "performance": {
+      "reactions": 0,
+      "comments": 0,
+      "comments_total": 1,
+      "own_comments": 1,
+      "shares": 0,
+      "score": 0
+    }
+  },
+  {
+    "post_id": "1920842954802282_1663261969174462",
+    "title": "Ổ cắm thông minh Matter rẻ bèo: Dùng Apple Home mê đến mức mua thêm",
+    "summary": "Một biên tập viên 9to5Mac mua hai ổ cắm thông minh Matter hoạt động với Apple Home từ năm ngoái, một năm sau mua thêm ba chiếc cùng loại. Giá rẻ, dễ dùng nên anh coi đây là phụ kiện đáng mua nhất.",
+    "category": "Tin nóng",
+    "visual_type": "stat",
+    "source": "9to5Mac",
+    "article_link": "https://9to5mac.com/2026/12/24/these-affordable-matter-smart-plugs-are-the-apple-home-accessory-i-keep-buying/",
+    "bullets": [
+      "🔌 Năm ngoái mua 2 ổ cắm thông minh tương thích Apple Home, một năm sau mua thêm 3 chiếc cùng loại.",
+      "💸 Điểm hút khách: giá phải chăng, được tác giả xem là phụ kiện Apple Home đáng mua.",
+      "🏠 Chuẩn Matter giúp ổ cắm kết nối với Apple Home trên iPhone, iPad, Mac.",
+      "🔁 Mua lặp lại nhiều lần là dấu hiệu trải nghiệm dùng thực tế khá ổn.",
+      "💬 Bạn có đang dùng ổ cắm Matter với Apple Home không, loại nào đáng mua?"
+    ],
+    "publish_time": "2026-12-25T04:31:33.943861",
     "performance": null
   }
 ]
