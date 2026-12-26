@@ -11598,12 +11598,12 @@
     ],
     "publish_time": "2026-12-25T15:27:50.319538",
     "performance": {
-      "reactions": 0,
+      "reactions": 1,
       "comments": 0,
       "comments_total": 1,
       "own_comments": 1,
       "shares": 0,
-      "score": 0
+      "score": 1
     }
   },
   {
@@ -11646,6 +11646,30 @@
       "💬 Bạn nhận được thiết bị Apple nào dịp Giáng sinh này, và đã cài ngay app nào đầu tiên?"
     ],
     "publish_time": "2026-12-26T04:29:05.673909",
+    "performance": {
+      "reactions": 1,
+      "comments": 0,
+      "comments_total": 1,
+      "own_comments": 1,
+      "shares": 0,
+      "score": 1
+    }
+  },
+  {
+    "post_id": "1920842954802282_1664831355684190",
+    "title": "iOS 27.3 vừa lên chưa nguội, Apple đã vội vá bảo mật 27.3.1",
+    "summary": "Cuối năm 2026, iOS 27.3 vẫn được soi kỹ tính năng mới, trong khi Apple tiếp tục tung loạt bản vá bảo mật iOS 27.3.1. Người dùng iPhone nên cập nhật sớm để được bảo vệ tốt hơn.",
+    "category": "Tin nóng",
+    "visual_type": "timeline",
+    "source": "MacRumors",
+    "article_link": "https://www.macrumors.com/2026/12/26/top-stories-new-things-ios-27-3/",
+    "bullets": [
+      "📲 iOS 27.3 tiếp tục được điểm lại các thay đổi mới trong tuần này",
+      "🔒 iOS 27.3.1 là đợt cập nhật bảo mật mới, ra ngay sau 27.3",
+      "🎧 AirPods của Apple cũng đạt một cột mốc đáng chú ý vào cuối năm 2026",
+      "💬 Anh em đã cập nhật iOS 27.3.1 chưa, máy có chạy ổn hơn hay phát sinh lỗi mới?"
+    ],
+    "publish_time": "2026-12-26T14:40:12.549652",
     "performance": null
   }
 ]
