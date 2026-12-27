@@ -11697,11 +11697,11 @@
     "publish_time": "2026-12-26T19:55:05.162486",
     "performance": {
       "reactions": 0,
-      "comments": 0,
-      "comments_total": 1,
+      "comments": 1,
+      "comments_total": 2,
       "own_comments": 1,
       "shares": 0,
-      "score": 0
+      "score": 3
     }
   },
   {
@@ -11720,6 +11720,31 @@
       "💬 Anh em có muốn bỏ nút bấm vật lý trên iPhone không?"
     ],
     "publish_time": "2026-12-26T23:22:53.178599",
+    "performance": {
+      "reactions": 1,
+      "comments": 2,
+      "comments_total": 3,
+      "own_comments": 1,
+      "shares": 0,
+      "score": 7
+    }
+  },
+  {
+    "post_id": "1920842954802282_1665419972291995",
+    "title": "Mật khẩu Mac gõ hai lần mỗi tuần: mắt xích bảo mật yếu nhất?",
+    "summary": "Bài Apple @ Work của 9to5Mac cảnh báo mật khẩu đăng nhập Mac, thứ người dùng gõ nhiều lần mỗi tuần, có thể là mắt xích bảo mật yếu nhất. Doanh nghiệp dùng Mac cần chú ý.",
+    "category": "Tin nóng",
+    "visual_type": "announcement",
+    "source": "9to5Mac",
+    "article_link": "https://9to5mac.com/2026/12/26/the-password-you-type-twice-a-week-is-the-weakest-link-on-your-mac/",
+    "bullets": [
+      "🔐 Mật khẩu đăng nhập Mac được nhắc đến như mắt xích bảo mật yếu nhất.",
+      "⌨️ Người dùng gõ mật khẩu này khoảng hai lần mỗi tuần.",
+      "🏢 Bài thuộc chuyên mục Apple @ Work, hướng tới doanh nghiệp và quản trị IT dùng Mac.",
+      "🤝 Chuyên mục do Mosyle tài trợ, đơn vị tự nhận là nền tảng hợp nhất duy nhất cho Apple.",
+      "💬 Anh em có đang dùng chung một mật khẩu cho Mac và các tài khoản khác không?"
+    ],
+    "publish_time": "2026-12-27T04:08:47.011819",
     "performance": null
   }
 ]
