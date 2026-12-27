@@ -11671,12 +11671,12 @@
     ],
     "publish_time": "2026-12-26T14:40:12.549652",
     "performance": {
-      "reactions": 1,
+      "reactions": 2,
       "comments": 0,
       "comments_total": 1,
       "own_comments": 1,
       "shares": 0,
-      "score": 1
+      "score": 2
     }
   },
   {
@@ -11696,12 +11696,12 @@
     ],
     "publish_time": "2026-12-26T19:55:05.162486",
     "performance": {
-      "reactions": 0,
+      "reactions": 1,
       "comments": 1,
       "comments_total": 2,
       "own_comments": 1,
       "shares": 0,
-      "score": 3
+      "score": 4
     }
   },
   {
@@ -11721,12 +11721,12 @@
     ],
     "publish_time": "2026-12-26T23:22:53.178599",
     "performance": {
-      "reactions": 1,
+      "reactions": 2,
       "comments": 2,
       "comments_total": 3,
       "own_comments": 1,
       "shares": 0,
-      "score": 7
+      "score": 8
     }
   },
   {
@@ -11745,6 +11745,31 @@
       "💬 Anh em có đang dùng chung một mật khẩu cho Mac và các tài khoản khác không?"
     ],
     "publish_time": "2026-12-27T04:08:47.011819",
+    "performance": {
+      "reactions": 1,
+      "comments": 0,
+      "comments_total": 1,
+      "own_comments": 1,
+      "shares": 0,
+      "score": 1
+    }
+  },
+  {
+    "post_id": "1920842954802282_1665930925574233",
+    "title": "iOS 27 giải quyết nỗi bực ảnh chưa kịp đồng bộ iCloud",
+    "summary": "iOS 27 bổ sung tính năng mới cho iCloud Photos, giúp xử lý tình huống chụp ảnh trên iPhone nhưng chưa kịp đồng bộ sang iPad hoặc Mac để chỉnh sửa. Đặc biệt hữu ích trong dịp lễ cuối năm.",
+    "category": "iPhone",
+    "visual_type": "announcement",
+    "source": "9to5Mac",
+    "article_link": "https://9to5mac.com/2026/12/24/ios-27-icloud-photos-sync-immediately/",
+    "bullets": [
+      "📸 Tình huống: chụp ảnh trên iPhone nhưng chưa thấy trên iPad hoặc Mac khi cần chỉnh sửa.",
+      "☁️ iOS 27 bổ sung tính năng mới cho iCloud Photos để giải quyết vấn đề này.",
+      "🎄 Đặc biệt hữu ích vào dịp lễ, lúc lượng ảnh chụp tăng mạnh.",
+      "🔄 Phù hợp người dùng nhiều thiết bị Apple: iPhone, iPad và Mac.",
+      "💬 Anh em có hay bị kẹt ảnh chưa đồng bộ khi cần sửa gấp không?"
+    ],
+    "publish_time": "2026-12-27T15:02:23.395097",
     "performance": null
   }
 ]
