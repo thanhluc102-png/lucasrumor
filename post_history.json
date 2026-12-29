@@ -11845,6 +11845,31 @@
       "💬 Lịch iPhone của bạn đang hiện tuần mấy, và bạn có hay dùng số tuần để lên kế hoạch không?"
     ],
     "publish_time": "2026-12-28T18:30:54.754662",
+    "performance": {
+      "reactions": 1,
+      "comments": 0,
+      "comments_total": 1,
+      "own_comments": 1,
+      "shares": 0,
+      "score": 1
+    }
+  },
+  {
+    "post_id": "1920842954802282_1667564462077546",
+    "title": "WhatsApp trên iPhone sắp có khiên chống máy tính lượng tử",
+    "summary": "WhatsApp đang triển khai mã hóa hậu lượng tử (post-quantum) cho các cuộc trò chuyện cá nhân, một số nhóm chat cũng có. Người dùng iPhone được tăng lớp bảo vệ trước nguy cơ bị giải mã trong tương lai, không cần thao tác gì thêm.",
+    "category": "Tin nóng",
+    "visual_type": "announcement",
+    "source": "9to5Mac",
+    "article_link": "https://9to5mac.com/2026/12/28/whatsapp-is-bringing-post-quantum-protection-to-iphone-users/",
+    "bullets": [
+      "🔐 WhatsApp bắt đầu triển khai mã hóa hậu lượng tử cho các cuộc trò chuyện cá nhân",
+      "👥 Một số nhóm chat cũng đã được áp dụng, nhưng chưa rõ mức độ phủ sóng",
+      "📱 Người dùng iPhone nằm trong nhóm được hưởng lớp bảo vệ mới này",
+      "🛡️ Mục tiêu: chống nguy cơ tin nhắn bị giải mã bởi máy tính lượng tử trong tương lai",
+      "💬 Anh em có thấy mã hóa hậu lượng tử là cần thiết hay chỉ là chiêu marketing?"
+    ],
+    "publish_time": "2026-12-29T02:45:13.140428",
     "performance": null
   }
 ]
