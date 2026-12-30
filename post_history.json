@@ -11871,12 +11871,12 @@
     ],
     "publish_time": "2026-12-29T02:45:13.140428",
     "performance": {
-      "reactions": 0,
+      "reactions": 1,
       "comments": 0,
       "comments_total": 1,
       "own_comments": 1,
       "shares": 0,
-      "score": 0
+      "score": 1
     }
   },
   {
@@ -11921,12 +11921,12 @@
     ],
     "publish_time": "2026-12-29T19:48:15.233343",
     "performance": {
-      "reactions": 1,
+      "reactions": 3,
       "comments": 0,
       "comments_total": 1,
       "own_comments": 1,
       "shares": 0,
-      "score": 1
+      "score": 3
     }
   },
   {
@@ -11945,6 +11945,31 @@
       "💬 Dung lượng iPhone của anh em có tự nhiên đầy lên bất thường từ khi dùng AirPods Pro 3 không?"
     ],
     "publish_time": "2026-12-30T01:11:17.711097",
+    "performance": {
+      "reactions": 2,
+      "comments": 0,
+      "comments_total": 1,
+      "own_comments": 1,
+      "shares": 0,
+      "score": 2
+    }
+  },
+  {
+    "post_id": "1920842954802282_1669078201926172",
+    "title": "Điều khiển AI Agent tự host ngay từ iPhone: Đã có app chính thức!",
+    "summary": "Nous Research chính thức đưa ứng dụng Hermes Mobile lên App Store sau giai đoạn beta công khai trên TestFlight từ cuối tháng 10, cho phép người dùng điều khiển Hermes Agent tự host trực tiếp từ iPhone.",
+    "category": "Apple AI",
+    "visual_type": "announcement",
+    "source": "9to5Mac",
+    "article_link": "https://9to5mac.com/2026/12/29/you-can-now-control-your-self-hosted-hermes-agent-from-your-iphone/",
+    "bullets": [
+      "📱 Hermes Mobile chính thức có mặt trên App Store, dành cho iPhone",
+      "🧪 Trước đó đã beta công khai trên TestFlight từ cuối tháng 10",
+      "🏠 Dùng để điều khiển Hermes Agent tự host, do người dùng tự vận hành",
+      "🏢 Ứng dụng do Nous Research phát triển",
+      "💬 Anh em có dám giao việc cho AI Agent tự host rồi điều khiển từ xa bằng iPhone không?"
+    ],
+    "publish_time": "2026-12-30T11:31:54.820171",
     "performance": null
   }
 ]
