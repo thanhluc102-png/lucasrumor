@@ -11971,12 +11971,12 @@
     ],
     "publish_time": "2026-12-30T11:31:54.820171",
     "performance": {
-      "reactions": 2,
+      "reactions": 3,
       "comments": 0,
       "comments_total": 1,
       "own_comments": 1,
       "shares": 0,
-      "score": 2
+      "score": 3
     }
   },
   {
@@ -11996,12 +11996,12 @@
     ],
     "publish_time": "2026-12-30T19:00:12.869447",
     "performance": {
-      "reactions": 1,
+      "reactions": 2,
       "comments": 0,
       "comments_total": 1,
       "own_comments": 1,
       "shares": 0,
-      "score": 1
+      "score": 2
     }
   },
   {
@@ -12020,6 +12020,31 @@
       "💬 Anh em thấy lời xin lỗi này đã đủ chưa, hay phát ngôn đó mới là suy nghĩ thật của giới công nghệ?"
     ],
     "publish_time": "2026-12-31T00:52:52.819809",
+    "performance": {
+      "reactions": 2,
+      "comments": 0,
+      "comments_total": 1,
+      "own_comments": 1,
+      "shares": 0,
+      "score": 2
+    }
+  },
+  {
+    "post_id": "1920842954802282_1670184801815512",
+    "title": "Apple âm thầm khai tử hàng loạt sản phẩm năm 2026: Máy bạn có trong danh sách?",
+    "summary": "Chỉ còn hai tuần nữa là hết năm 2026, MacRumors tổng hợp những sản phẩm Apple đã ngừng bán trong năm nay. Mỗi lần khai tử đều có điểm riêng, và người dùng đang dùng các dòng này cần chú ý.",
+    "category": "Tin nóng",
+    "visual_type": "timeline",
+    "source": "MacRumors",
+    "article_link": "https://www.macrumors.com/2026/12/31/apple-discontinued-products-in-2026/",
+    "bullets": [
+      "🗓️ Tổng kết được đăng khi năm 2026 chỉ còn khoảng 2 tuần nữa là kết thúc",
+      "🧾 MacRumors nhấn mạnh mỗi lần khai tử đều có điểm đặc biệt riêng",
+      "🖥️ Ảnh minh họa là Mac Pro đời 2013, gợi ý dòng này có thể nằm trong câu chuyện",
+      "⚠️ Dữ liệu gốc bị cắt nên chưa có danh sách đầy đủ, hãy đối chiếu bài gốc để biết chi tiết",
+      "💬 Bạn tiếc sản phẩm Apple nào đã bị khai tử nhất?"
+    ],
+    "publish_time": "2026-12-31T11:55:38.022611",
     "performance": null
   }
 ]
