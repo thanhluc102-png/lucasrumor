@@ -36,5 +36,7 @@ jobs:
           git config --local user.email "action@github.com"
           git config --local user.name "GitHub Action"
           git add bumped_posts.json
-          git commit -m "Auto-update bumped_posts.json" || exit 0
+          git diff --cached --quiet && exit 0
+          git commit -m "Auto-update bumped_posts.json [skip ci]"
+          git pull --rebase origin main || true
           git push
