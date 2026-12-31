@@ -11896,12 +11896,12 @@
     ],
     "publish_time": "2026-12-29T11:59:41.724891",
     "performance": {
-      "reactions": 2,
+      "reactions": 3,
       "comments": 0,
       "comments_total": 1,
       "own_comments": 1,
       "shares": 0,
-      "score": 2
+      "score": 3
     }
   },
   {
@@ -11921,12 +11921,12 @@
     ],
     "publish_time": "2026-12-29T19:48:15.233343",
     "performance": {
-      "reactions": 3,
+      "reactions": 4,
       "comments": 0,
       "comments_total": 1,
       "own_comments": 1,
       "shares": 0,
-      "score": 3
+      "score": 4
     }
   },
   {
@@ -11995,6 +11995,31 @@
       "💬 Anh em có dám chỉ mang iPhone thay ví giấy tờ khi đi sân bay không?"
     ],
     "publish_time": "2026-12-30T19:00:12.869447",
+    "performance": {
+      "reactions": 1,
+      "comments": 0,
+      "comments_total": 1,
+      "own_comments": 1,
+      "shares": 0,
+      "score": 1
+    }
+  },
+  {
+    "post_id": "1920842954802282_1669686161865376",
+    "title": "Sếp AI của Meta xin lỗi vì gọi con người là 'ngu ngốc'",
+    "summary": "Alexandr Wang, giám đốc AI của Meta, xin lỗi sau khi đoạn ghi âm dài 45 phút bị rò rỉ. Ông chê trí thông minh con người, dùng từ ngữ xúc phạm và dự đoán AI sẽ làm nhiều người mất việc.",
+    "category": "Tin nóng",
+    "visual_type": "stat",
+    "source": "MacRumors",
+    "article_link": "https://www.macrumors.com/2026/12/30/meta-ai-chief-ai-comments/",
+    "bullets": [
+      "🎙️ Đoạn ghi âm dài 45 phút với các nhà sáng lập startup được ghi lại vào mùa hè.",
+      "🤖 Wang cho rằng AI sẽ đảo lộn nền kinh tế, khiến con người thất nghiệp và định hình lại xã hội.",
+      "🗞️ The New York Times đăng tin ngày 29/12/2026 dựa trên bản ghi âm bị rò rỉ.",
+      "🙇 Ông đã xin lỗi vì lời chê trí thông minh con người và việc dùng từ ngữ xúc phạm.",
+      "💬 Anh em thấy lời xin lỗi này đã đủ chưa, hay phát ngôn đó mới là suy nghĩ thật của giới công nghệ?"
+    ],
+    "publish_time": "2026-12-31T00:52:52.819809",
     "performance": null
   }
 ]
