@@ -12121,12 +12121,12 @@
     ],
     "publish_time": "2027-01-01T12:08:29.313033",
     "performance": {
-      "reactions": 2,
+      "reactions": 3,
       "comments": 0,
       "comments_total": 1,
       "own_comments": 1,
       "shares": 0,
-      "score": 2
+      "score": 3
     }
   },
   {
@@ -12145,6 +12145,31 @@
       "💬 Anh em có tin tưởng dùng bằng lái trên iPhone thay thẻ nhựa không?"
     ],
     "publish_time": "2027-01-01T21:57:18.064256",
+    "performance": {
+      "reactions": 1,
+      "comments": 0,
+      "comments_total": 1,
+      "own_comments": 1,
+      "shares": 0,
+      "score": 1
+    }
+  },
+  {
+    "post_id": "1920842954802282_1672301811603811",
+    "title": "MacBook Pro 15 inch 2019 chính thức 'khai tử': Ai đang dùng sẽ ra sao?",
+    "summary": "Apple vừa chuyển MacBook Pro 15 inch 2019 sang danh sách sản phẩm lỗi thời (obsolete). Đây là mẫu 15 inch có Touch Bar cuối cùng bị khai tử, nghĩa là mọi dòng 15 inch Touch Bar giờ đều hết được hỗ trợ phần cứng.",
+    "category": "MacBook",
+    "visual_type": "announcement",
+    "source": "9to5Mac",
+    "article_link": "https://9to5mac.com/2026/12/31/every-15-inch-macbook-pro-with-a-touch-bar-is-now-obsolete/",
+    "bullets": [
+      "🗓️ Ngày 31/12/2026, Apple cập nhật danh sách vintage và obsolete của mình.",
+      "💻 MacBook Pro 15 inch 2019 bị chuyển sang nhóm lỗi thời (obsolete).",
+      "🔧 Nhóm obsolete thường không còn được Apple sửa chữa phần cứng chính hãng hay cung cấp linh kiện.",
+      "🧩 Mọi MacBook Pro 15 inch có Touch Bar giờ đều nằm trong nhóm lỗi thời.",
+      "💬 Anh em còn ai đang cày MacBook Pro Touch Bar 15 inch không, định giữ hay lên đời?"
+    ],
+    "publish_time": "2027-01-02T04:44:57.921863",
     "performance": null
   }
 ]
